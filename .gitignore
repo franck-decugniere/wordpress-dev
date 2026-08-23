@@ -1,0 +1,19 @@
+# Docker / runtime data
+.env.local
+*.log
+
+# WordPress generated data
+uploads/*
+!uploads/.gitkeep
+
+# Local plugin/theme dependencies
+plugins/*/vendor/
+plugins/*/node_modules/
+themes/*/vendor/
+themes/*/node_modules/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
